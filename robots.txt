@@ -1,0 +1,3 @@
+# Blick in die Sterne: Die Seite soll in keiner Suchmaschine erscheinen.
+User-agent: *
+Disallow: /
